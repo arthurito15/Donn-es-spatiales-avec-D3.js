@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TP3 DataViz - Déchets DEEE en France</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Déchets DEEE collectés en déchèterie</h1>
+  <p class="sub">Tonnage par département, de 2009 à 2021</p>
+
+  <div id="controls">
+    <input id="slider" type="range" value="0" min="0" max="6" step="1" /><br/>
+    <span id="day">2009</span>
+  </div>
+
+  <div id="map"></div>
+  <div id="tooltip"></div>
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f5f5f5;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+
+.sub {
+  margin-top: 0;
+  color: #666;
+}
+
+#controls {
+  margin-bottom: 10px;
+}
+
+#slider {
+  width: 320px;
+}
+
+#day {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.departement {
+  stroke: #fff;
+  stroke-width: 0.5px;
+}
+
+.departement:hover {
+  stroke: #000;
+  stroke-width: 1.5px;
+}
+
+.legend-label {
+  font-size: 12px;
+  fill: #444;
+}
+
+#tooltip {
+  position: absolute;
+  display: none;
+  pointer-events: none;
+  background: #222;
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+}
