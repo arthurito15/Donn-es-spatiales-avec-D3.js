@@ -1,1 +1,1 @@
-# Donn-es-spatiales-avec-D3.js
+# Aurore Takouezim (p2609805) &  Konkobo Ulrich Athur (p2513439)
