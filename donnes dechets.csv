@@ -1,0 +1,101 @@
+__id,ANNEE,C_REGION,L_REGION,C_DEPT,N_DEPT,C_TYP_REG_DECHET,L_TYP_REG_DECHET,TONNAGE_T
+705,2011,84,Auvergne-Rhône-Alpes,01,Ain,02F,DEEE,4182.63
+712,2011,84,Auvergne-Rhône-Alpes,03,Allier,02F,DEEE,2524.99
+719,2011,84,Auvergne-Rhône-Alpes,07,Ardèche,02F,DEEE,1781.57
+726,2011,84,Auvergne-Rhône-Alpes,15,Cantal,02F,DEEE,464.43
+733,2011,84,Auvergne-Rhône-Alpes,26,Drôme,02F,DEEE,2772.38
+740,2011,84,Auvergne-Rhône-Alpes,38,Isère,02F,DEEE,6556.42
+747,2011,84,Auvergne-Rhône-Alpes,42,Loire,02F,DEEE,4280.3
+754,2011,84,Auvergne-Rhône-Alpes,43,Haute-Loire,02F,DEEE,853.01
+761,2011,84,Auvergne-Rhône-Alpes,63,Puy-de-Dôme,02F,DEEE,3424.31
+768,2011,84,Auvergne-Rhône-Alpes,69,Rhône,02F,DEEE,8456.55
+775,2011,84,Auvergne-Rhône-Alpes,73,Savoie,02F,DEEE,4082.26
+782,2011,84,Auvergne-Rhône-Alpes,74,Haute-Savoie,02F,DEEE,4984.88
+789,2011,27,Bourgogne-Franche-Comté,21,Cote-d'Or,02F,DEEE,3486.5
+796,2011,27,Bourgogne-Franche-Comté,25,Doubs,02F,DEEE,3541.73
+803,2011,27,Bourgogne-Franche-Comté,39,Jura,02F,DEEE,2412.95
+810,2011,27,Bourgogne-Franche-Comté,58,Nièvre,02F,DEEE,1716.81
+817,2011,27,Bourgogne-Franche-Comté,70,Haute-Saône,02F,DEEE,2201.44
+824,2011,27,Bourgogne-Franche-Comté,71,Saône-et-Loire,02F,DEEE,3838.51
+831,2011,27,Bourgogne-Franche-Comté,89,Yonne,02F,DEEE,2834.05
+838,2011,27,Bourgogne-Franche-Comté,90,Territoire-de-Belfort,02F,DEEE,636.69
+846,2011,53,Bretagne,22,Cotes-d'Armor,02F,DEEE,4125.71
+853,2011,53,Bretagne,29,Finistère,02F,DEEE,4950.85
+860,2011,53,Bretagne,35,Ille-et-Vilaine,02F,DEEE,5899.83
+868,2011,53,Bretagne,56,Morbihan,02F,DEEE,3564.12
+875,2011,24,"Centre-Val de Loire",18,Cher,02F,DEEE,1010.03
+882,2011,24,"Centre-Val de Loire",28,Eure-et-Loir,02F,DEEE,2468.33
+889,2011,24,"Centre-Val de Loire",36,Indre,02F,DEEE,1398.84
+895,2011,24,"Centre-Val de Loire",37,Indre-et-Loire,02F,DEEE,2339.36
+902,2011,24,"Centre-Val de Loire",41,Loir-et-Cher,02F,DEEE,1263.69
+909,2011,24,"Centre-Val de Loire",45,Loiret,02F,DEEE,3798.23
+916,2011,94,Corse,2A,Corse-du-Sud,02F,DEEE,470
+923,2011,94,Corse,2B,Haute-Corse,02F,DEEE,1407.7
+930,2011,97,DROM-COM,971,Guadeloupe,02F,DEEE,585.45
+937,2011,97,DROM-COM,972,Martinique,02F,DEEE,736.57
+943,2011,97,DROM-COM,973,Guyane,02F,DEEE,210.9
+949,2011,97,DROM-COM,974,"La Réunion",02F,DEEE,2312.76
+956,2011,44,"Grand Est",08,Ardennes,02F,DEEE,1700.79
+963,2011,44,"Grand Est",10,Aube,02F,DEEE,1320.92
+970,2011,44,"Grand Est",51,Marne,02F,DEEE,2806.98
+977,2011,44,"Grand Est",52,Haute-Marne,02F,DEEE,753.26
+984,2011,44,"Grand Est",54,Meurthe-et-Moselle,02F,DEEE,3465.71
+991,2011,44,"Grand Est",55,Meuse,02F,DEEE,847.71
+998,2011,44,"Grand Est",57,Moselle,02F,DEEE,4507.91
+1005,2011,44,"Grand Est",67,Bas-Rhin,02F,DEEE,6275.76
+1012,2011,44,"Grand Est",68,Haut-Rhin,02F,DEEE,3764.38
+1019,2011,44,"Grand Est",88,Vosges,02F,DEEE,2909.23
+1026,2011,32,Hauts-de-France,02,Aisne,02F,DEEE,2199.81
+1033,2011,32,Hauts-de-France,59,Nord,02F,DEEE,6128.31
+1040,2011,32,Hauts-de-France,60,Oise,02F,DEEE,4514.63
+1047,2011,32,Hauts-de-France,62,Pas-de-Calais,02F,DEEE,6769.52
+1054,2011,32,Hauts-de-France,80,Somme,02F,DEEE,2312.69
+1061,2011,11,Ile-de-France,75,Paris,02F,DEEE,171.28
+1068,2011,11,Ile-de-France,77,Seine-et-Marne,02F,DEEE,2779.99
+1075,2011,11,Ile-de-France,78,Yvelines,02F,DEEE,2204.08
+1082,2011,11,Ile-de-France,91,Essonne,02F,DEEE,3068.28
+1089,2011,11,Ile-de-France,92,Hauts-de-seine,02F,DEEE,916.8
+1096,2011,11,Ile-de-France,93,Seine-Saint-Denis,02F,DEEE,872.35
+1103,2011,11,Ile-de-France,94,Val-de-Marne,02F,DEEE,756.23
+1110,2011,11,Ile-de-France,95,Val-d'Oise,02F,DEEE,2133.26
+1117,2011,28,Normandie,14,Calvados,02F,DEEE,3700.73
+1124,2011,28,Normandie,27,Eure,02F,DEEE,2510.37
+1131,2011,28,Normandie,50,Manche,02F,DEEE,3068.31
+1138,2011,28,Normandie,61,Orne,02F,DEEE,1693.89
+1145,2011,28,Normandie,76,Seine-Maritime,02F,DEEE,5960.83
+1152,2011,75,Nouvelle-Aquitaine,16,Charente,02F,DEEE,2426.79
+1159,2011,75,Nouvelle-Aquitaine,17,Charente-Maritime,02F,DEEE,4495.05
+1166,2011,75,Nouvelle-Aquitaine,19,Corrèze,02F,DEEE,1571.3
+1173,2011,75,Nouvelle-Aquitaine,23,Creuse,02F,DEEE,854.71
+1180,2011,75,Nouvelle-Aquitaine,24,Dordogne,02F,DEEE,1681.09
+1187,2011,75,Nouvelle-Aquitaine,33,Gironde,02F,DEEE,4044.16
+1194,2011,75,Nouvelle-Aquitaine,40,Landes,02F,DEEE,2337.86
+1201,2011,75,Nouvelle-Aquitaine,47,Lot-et-Garonne,02F,DEEE,1685.37
+1208,2011,75,Nouvelle-Aquitaine,64,Pyrénées-Atlantiques,02F,DEEE,4250.81
+1215,2011,75,Nouvelle-Aquitaine,79,Deux-Sèvres,02F,DEEE,2132.02
+1222,2011,75,Nouvelle-Aquitaine,86,Vienne,02F,DEEE,2064.44
+1229,2011,75,Nouvelle-Aquitaine,87,Haute-Vienne,02F,DEEE,2170.48
+1236,2011,76,Occitanie,09,Ariège,02F,DEEE,1328.77
+1243,2011,76,Occitanie,11,Aude,02F,DEEE,1369.75
+1250,2011,76,Occitanie,12,Aveyron,02F,DEEE,2026.25
+1257,2011,76,Occitanie,30,Gard,02F,DEEE,1460.15
+1264,2011,76,Occitanie,31,Haute-Garonne,02F,DEEE,3135.63
+1271,2011,76,Occitanie,32,Gers,02F,DEEE,1028.5
+1278,2011,76,Occitanie,34,Hérault,02F,DEEE,3297.41
+1285,2011,76,Occitanie,46,Lot,02F,DEEE,1724.63
+1292,2011,76,Occitanie,48,Lozère,02F,DEEE,691.75
+1298,2011,76,Occitanie,65,Hautes-Pyrénées,02F,DEEE,989.51
+1305,2011,76,Occitanie,66,Pyrénées-Orientales,02F,DEEE,620.43
+1312,2011,76,Occitanie,81,Tarn,02F,DEEE,2894.92
+1319,2011,76,Occitanie,82,Tarn-et-Garonne,02F,DEEE,1275.32
+1326,2011,52,"Pays de la Loire",44,Loire-Atlantique,02F,DEEE,4151.39
+1333,2011,52,"Pays de la Loire",49,Maine-et-Loire,02F,DEEE,4592.92
+1341,2011,52,"Pays de la Loire",53,Mayenne,02F,DEEE,1791.92
+1349,2011,52,"Pays de la Loire",72,Sarthe,02F,DEEE,2812.44
+1356,2011,52,"Pays de la Loire",85,Vendée,02F,DEEE,4395.09
+1362,2011,93,"Provence-Alpes-Côte d'Azur",04,Alpes-de-Haute-Provence,02F,DEEE,1131.26
+1369,2011,93,"Provence-Alpes-Côte d'Azur",05,Hautes-Alpes,02F,DEEE,1267.61
+1376,2011,93,"Provence-Alpes-Côte d'Azur",06,Alpes-Maritimes,02F,DEEE,3584.2
+1383,2011,93,"Provence-Alpes-Côte d'Azur",13,Bouches-du-Rhône,02F,DEEE,2944.04
+1390,2011,93,"Provence-Alpes-Côte d'Azur",83,Var,02F,DEEE,3800.93
+1397,2011,93,"Provence-Alpes-Côte d'Azur",84,Vaucluse,02F,DEEE,2300.68
