@@ -1,5 +1,5 @@
-const GEOJSON_URL = "departement.geojson";
-const CSV_FILE = "donnes_dechetsAll.csv";
+const GEOJSON_URL = "https://raw.githubusercontent.com/arthurito15/Donn-es-spatiales-avec-D3.js/refs/heads/main/departement.geojson";
+const CSV_FILE = "https://raw.githubusercontent.com/arthurito15/Donn-es-spatiales-avec-D3.js/refs/heads/main/donnes%20dechetsAll.csv";
 const COL_DEPT = "C_DEPT";
 
 const years = [2009, 2011, 2013, 2015, 2017, 2019, 2021];
